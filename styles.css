@@ -1,0 +1,38 @@
+:root{
+  --bg:#07101a; --panel:#071827; --accent:#ff7a59; --accent2:#ffd86b;
+}
+*{box-sizing:border-box;font-family:Inter,system-ui,Segoe UI,Roboto,Arial}
+html,body{height:100%;margin:0;background:linear-gradient(180deg,#021026 0%, #07101a 60%);color:#e6eef8}
+.wrap{display:flex;min-height:100vh;align-items:stretch}
+.panel-left{width:36%;min-width:320px;padding:48px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-right:1px solid rgba(255,255,255,0.03)}
+.brand{font-weight:900;font-size:28px;letter-spacing:0.6px;color:var(--accent)}
+.desc{margin-top:18px;color:rgba(230,238,248,0.8);line-height:1.4}
+
+.panel-right{flex:1;display:flex;align-items:center;justify-content:center;padding:40px}
+.form{width:420px;max-width:90%;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:22px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);box-shadow:0 12px 40px rgba(0,0,0,0.6);display:none;flex-direction:column;gap:12px}
+.form.active{display:flex}
+.form h2{margin-bottom:6px}
+label{font-size:13px;color:rgba(230,238,248,0.95);display:flex;flex-direction:column;gap:8px;font-weight:600}
+input[type="text"],input[type="password"],#verify-code{
+  padding:10px 12px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:rgba(255,255,255,0.02);color:inherit;
+}
+.row{display:flex;gap:10px;align-items:center;margin-top:6px}
+.btn{padding:10px 14px;border-radius:10px;border:none;cursor:pointer;font-weight:800}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#07101a}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:inherit}
+
+.msg{margin-top:8px;color:#ffd9d9;font-size:13px;min-height:18px}
+
+/* modal */
+.modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(2,6,23,0.6);z-index:30}
+.modal.hidden{display:none}
+.modal-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:12px;width:360px;border:1px solid rgba(255,255,255,0.03)}
+.modal-card h3{margin-bottom:6px}
+#verify-info{color:rgba(230,238,248,0.8);margin-bottom:8px}
+
+/* app area */
+.hidden{display:none}
+.app-header{display:flex;justify-content:space-between;align-items:center;width:100%;max-width:900px;margin-bottom:14px}
+.welcome{font-weight:900;font-size:18px}
+.sub{color:rgba(230,238,248,0.75);font-size:13px}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);width:100%;max-width:900px}

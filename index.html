@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Đăng nhập • Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="panel-left">
+      <div class="brand">FF Panel • Demo</div>
+      <div class="desc">Đăng nhập hoặc tạo tài khoản mới. Sau khi tạo tài khoản, bạn sẽ nhận mã xác thực (mô phỏng) và được yêu cầu đăng nhập lại.</div>
+    </div>
+
+    <div class="panel-right">
+      <!-- LOGIN FORM -->
+      <div id="auth-forms">
+        <form id="login-form" class="form active">
+          <h2>Đăng nhập</h2>
+          <label>Tên đăng nhập
+            <input type="text" id="login-username" required autocomplete="username">
+          </label>
+          <label>Mật khẩu
+            <input type="password" id="login-password" required autocomplete="current-password">
+          </label>
+          <div class="row">
+            <button type="submit" class="btn primary">Đăng nhập</button>
+            <button type="button" id="go-register" class="btn ghost">Tạo tài khoản</button>
+          </div>
+          <div id="login-msg" class="msg"></div>
+        </form>
+
+        <form id="register-form" class="form">
+          <h2>Tạo tài khoản</h2>
+          <label>Tên đăng nhập
+            <input type="text" id="reg-username" required>
+          </label>
+          <label>Mật khẩu
+            <input type="password" id="reg-password" required>
+          </label>
+          <label>Số điện thoại hoặc Email
+            <input type="text" id="reg-contact" placeholder="vd: 0988xxxxxx hoặc you@mail.com" required>
+          </label>
+          <div class="row">
+            <button type="submit" class="btn primary">Tạo tài khoản</button>
+            <button type="button" id="back-login" class="btn ghost">Quay lại</button>
+          </div>
+          <div id="reg-msg" class="msg"></div>
+        </form>
+      </div>
+
+      <!-- VERIFICATION MODAL (simulated send) -->
+      <div id="verify-modal" class="modal hidden">
+        <div class="modal-card">
+          <h3>Nhập mã xác thực</h3>
+          <p id="verify-info">Mã đã được gửi tới <span id="verify-dest"></span></p>
+          <input id="verify-code" placeholder="Mã (6 chữ số)">
+          <div class="row">
+            <button id="verify-btn" class="btn primary">Xác thực</button>
+            <button id="verify-cancel" class="btn ghost">Hủy</button>
+          </div>
+          <div id="verify-msg" class="msg"></div>
+        </div>
+      </div>
+
+      <!-- AUTHENTICATED AREA -->
+      <div id="app-area" class="hidden">
+        <div class="app-header">
+          <div>
+            <div class="welcome">Xin chào, <span id="user-label"></span></div>
+            <div class="sub">Bạn đã đăng nhập thành công.</div>
+          </div>
+          <div>
+            <button id="logout-btn" class="btn ghost">Đăng xuất</button>
+          </div>
+        </div>
+
+        <div id="menu-area" class="card">
+          <!-- Bên trong menu là đây: bạn có thể dán panel UI demo trước đó vào div này -->
+          <h3>Menu (Bên trong menu là đây)</h3>
+          <p>Chèn giao diện / chức năng demo ở đây. Hiện tại đây là vùng giữ chỗ.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
